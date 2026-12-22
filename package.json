@@ -1,0 +1,19 @@
+{
+  "name": "daily-coding-challenge-bot",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A Telegram/Discord bot that posts one coding question a day and the answer the next day",
+  "workspaces": [
+    "packages/backend",
+    "packages/frontend"
+  ],
+  "scripts": {
+    "db:up": "docker compose up -d",
+    "db:down": "docker compose down",
+    "dev": "npm run dev --workspace packages/backend",
+    "dev:frontend": "npm run dev --workspace packages/frontend",
+    "build": "npm run build --workspaces --if-present",
+    "test": "npm run test --workspace packages/backend"
+  },
+  "license": "MIT"
+}
